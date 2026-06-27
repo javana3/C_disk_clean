@@ -1,0 +1,15 @@
+bin/
+obj/
+dist/
+reports/
+.nuget/
+.tmp/
+
+packaging/**/bin/
+packaging/**/obj/
+
+*.user
+*.suo
+*.log
+*.etl
+packaging/Setup/payload.zip
